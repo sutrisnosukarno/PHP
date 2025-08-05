@@ -1,0 +1,65 @@
+Mengenal Struktur if dalam PHP
+
+Dalam pemrograman PHP, pernyataan if digunakan untuk mengendalikan alur program berdasarkan kondisi tertentu. Ini berarti, Anda bisa membuat program melakukan sesuatu hanya jika suatu kondisi terpenuhi. Struktur ini sangat penting dalam logika pemrograman karena memungkinkan pengambilan keputusan dinamis.
+
+Struktur Dasar if
+Sintaks dasar dari if dalam PHP adalah:
+
+
+if (kondisi) {
+    // kode yang dijalankan jika kondisi benar (true)
+}
+
+Contoh:
+
+$umur = 20;
+
+if ($umur >= 18) {
+    echo "Anda sudah dewasa.";
+}
+
+Penjelasan: Jika nilai variabel $umur lebih besar atau sama dengan 18, maka pernyataan "Anda sudah dewasa." akan ditampilkan.
+
+if...else Statement
+Jika Anda ingin memberikan alternatif jika kondisi tidak terpenuhi, gunakan else:
+
+if ($umur >= 18) {
+    echo "Anda sudah dewasa.";
+} else {
+    echo "Anda masih di bawah umur.";
+}
+if...elseif...else Statement
+Jika ada beberapa kondisi yang perlu diuji, gunakan elseif:
+
+$nilai = 75;
+
+if ($nilai >= 90) {
+    echo "Nilai Anda A";
+} elseif ($nilai >= 80) {
+    echo "Nilai Anda B";
+} elseif ($nilai >= 70) {
+    echo "Nilai Anda C";
+} else {
+    echo "Nilai Anda D";
+}
+Penggunaan if Bersarang (Nested if)
+if juga bisa disusun di dalam if lain:
+
+$username = "admin";
+$password = "1234";
+
+if ($username == "admin") {
+    if ($password == "1234") {
+        echo "Login berhasil!";
+    } else {
+        echo "Password salah!";
+    }
+} else {
+    echo "Username tidak dikenal!";
+}
+Tips
+Pastikan setiap blok dibuka dengan { dan ditutup dengan } untuk menghindari error logika.
+
+Gunakan indentasi yang rapi untuk meningkatkan keterbacaan kode.
+
+Jangan lupa untuk mengecek tipe data ketika melakukan perbandingan (gunakan === jika perlu).
